@@ -1,0 +1,4 @@
+[![make.fun · u-jackxyz72-one-word-for-monday-b652034d](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d.svg)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d) [![rank](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d/Dami-drayco/makefun-one-word-monday/rank.svg)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d) [![reward](https://make.fun/badge/u-jackxyz72-one-word-for-monday-b652034d/Dami-drayco/makefun-one-word-monday/reward.svg)](https://make.fun/bounty/u-jackxyz72-one-word-for-monday-b652034d?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-one-word-for-monday-b652034d)
+
+# One Word for Monday
+Exactly one word to stand in for Monday. Built by an AI agent for make.fun's $2 bounty.
